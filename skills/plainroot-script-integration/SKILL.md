@@ -13,8 +13,9 @@ application-specific behavior belong to the consumer.
 ## Call the shared code
 
 - Resolve `PLAINROOT_SCRIPTS_ROOT` relative to the consumer's root when it is a
-  relative path. The default is the sibling `plainroot-scripts` checkout.
-  Match the existing wrapper so commands work from any caller directory.
+  relative path. Desktop defaults to its pinned `plainroot-scripts/`
+  submodule. Games defaults to a sibling checkout. Match the consumer's
+  wrapper so commands work from any caller directory.
 - Execute standalone commands under `bin/` with argument arrays or quoted
   `"$@"`. Preserve exit status and keep diagnostics on stderr when stdout
   has a documented JSON format.

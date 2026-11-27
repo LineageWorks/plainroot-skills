@@ -9,9 +9,9 @@ Use the owning project's Just recipe when it has one. Inspect `just --list`
 and `just --show RECIPE` from that project before running a recipe that might
 prepare a build, refresh a stage, or start a session.
 
-The shared checkout defaults to `../plainroot-scripts` relative to the
-Desktop or Games checkout. Set `PLAINROOT_SCRIPTS_ROOT` to a reviewed
-checkout elsewhere. Read that checkout's README for its command contracts.
+Desktop uses its pinned `plainroot-scripts/` submodule. Games uses the
+sibling `../plainroot-scripts` checkout. Set `PLAINROOT_SCRIPTS_ROOT` to use
+a reviewed checkout elsewhere. Read that checkout's README for its command contracts.
 For automation, record the exact revision and use a pinned checkout.
 
 ## Test from an existing build
