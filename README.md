@@ -8,6 +8,8 @@ projects.
 | [Plainroot Agent Memory](skills/plainroot-agent-memory/SKILL.md) | Recall and maintain project-scoped context through the optional memory client. |
 | [Consumer localization](skills/plainroot-consumer-localization/SKILL.md) | Maintain English source strings and German, Russian, Arabic, and Hebrew catalogs. |
 | [Material Design 3](skills/material-design-3/SKILL.md) | Design and review PlainrootUI components and consumer interfaces. |
+| [Script usage](skills/plainroot-script-usage/SKILL.md) | Run focused Meson tests and localized commands in the right environment. |
+| [Script integration](skills/plainroot-script-integration/SKILL.md) | Reuse shared commands and Bash helpers from project workflows. |
 
 ## Use from a development workspace
 

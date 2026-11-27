@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plainroot Script Integration"
+  short_description: "Reuse shared scripts from Plainroot workflows"
+  default_prompt: "Use $plainroot-script-integration to integrate the shared helper into this Just recipe."

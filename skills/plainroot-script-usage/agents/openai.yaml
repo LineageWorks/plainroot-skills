@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plainroot Script Usage"
+  short_description: "Run shared tests and localized commands safely"
+  default_prompt: "Use $plainroot-script-usage to run the focused tests for this Plainroot change."
