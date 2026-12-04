@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plainroot Artwork Integration"
+  short_description: "Find and integrate shared Plainroot artwork"
+  default_prompt: "Use $plainroot-artwork-integration to find and integrate Plainroot artwork."
