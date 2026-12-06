@@ -13,6 +13,10 @@ projects.
 | [Script usage](skills/plainroot-script-usage/SKILL.md) | Run focused Meson tests and localized commands in the right environment. |
 | [Script integration](skills/plainroot-script-integration/SKILL.md) | Reuse shared commands and Bash helpers from project workflows. |
 
+| [Plainroot Gestures](skills/plainroot-gestures/SKILL.md) | Design, implement and verify touchpad and touchscreen gestures in Plainroot applications, including workspace and document navigation. |
+| [Plainroot Keybindings](skills/plainroot-keybindings/SKILL.md) | Design, implement and verify configurable keyboard shortcuts, logical modifiers, command routing and focus navigation for Plainroot applications. |
+| [Plainroot Pointer Interaction](skills/plainroot-pointer-interaction/SKILL.md) | Design, implement and verify mouse clicks, pointer movement, hover, selection, drag and contextual actions in Plainroot applications. |
+
 ## Use from a development workspace
 
 The Plainroot development workspace pins one checkout as the
