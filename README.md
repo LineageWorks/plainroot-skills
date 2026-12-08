@@ -6,6 +6,7 @@ projects.
 | Skill | Use it for |
 | --- | --- |
 | [Plainroot Agent Memory](skills/plainroot-agent-memory/SKILL.md) | Recall and maintain project-scoped context through the optional memory client. |
+| [Code documentation](skills/plainroot-code-documentation/SKILL.md) | Document source-level API contracts and verify the generated HTML and XML references. |
 | [Consumer localization](skills/plainroot-consumer-localization/SKILL.md) | Maintain English source strings and German, Russian, Arabic, and Hebrew catalogs. |
 | [Material Design 3](skills/material-design-3/SKILL.md) | Design and review PlainrootUI components and consumer interfaces. |
 | [Artwork integration](skills/plainroot-artwork-integration/SKILL.md) | Find, license, package, and integrate assets from plainroot-art. |
