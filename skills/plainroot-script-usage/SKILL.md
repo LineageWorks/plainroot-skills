@@ -36,6 +36,16 @@ status. Read the logs under the selected build directory's `meson-logs/`.
 A missing build is an input error for this runner. Use the owning build
 recipe when the task calls for preparing it.
 
+## Check a hidden debug window
+
+For a blank capture in nested Hyprland, first confirm that the Wayland
+socket and Hyprland instance identify the private debug session. Match
+the window's monitor and workspace in `hyprctl -j clients` to the
+monitor's active workspace in `hyprctl -j monitors`. If they differ,
+activate the window's workspace inside the nested compositor and check
+that a frame presents before tuning renderer options. Keep the host's
+special workspace hidden.
+
 ## Run with a specific locale
 
 Prefer a consumer's locale selector, such as `just --set locale ar run-about`
