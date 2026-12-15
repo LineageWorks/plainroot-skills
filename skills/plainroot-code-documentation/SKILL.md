@@ -62,3 +62,9 @@ When the user requests a different destination, deliver each requested edition
 as a complete directory so its relative links, search assets, and XML compound
 files travel together. Verify the output in that destination. Generated files
 under `build-docs/` are ignored by Git.
+
+## Chapter 08 documentation acceptance
+
+Follow the [approved roadmap](https://github.com/LineageWorks/plainroot-docs/blob/989cf18b0bac7b684a30b160df57f79bb572ae75/plainroot-second-design-iteration.md). Distinguish design proposals, approved directions, installed contracts and scoped qualification evidence. Record dependency changes, source/stage revisions, actual tests and limitations, recovery and handover proportionately. Reuse the existing generator; do not publish speculative API signatures. Keep authored manuals/tutorials separate from generated references; English canonical developer/maintainer references initially, progressive user localization with source revision and exact identifiers. Exclude private information and credentials.
+
+For future plainroot-vt, both Terminal amendments govern: headless in-house C/C++ Meson emulation, protocol-neutral graphics, independent compatibility adapters, no mandatory Ghostty/Zig/Kitty/external engine in target. Document actual interfaces only after inventory and implementation; distinguish current backend from target and preserve migration qualification requirements.
