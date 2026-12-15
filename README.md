@@ -44,6 +44,12 @@ Keep project-specific skills in the repository that owns their workflow.
 Update each shared skill and its metadata here, then advance the workspace
 pin to the reviewed commit.
 
+## Second Design Iteration — engineering workflow
+
+The [approved Chapter 08 roadmap](https://github.com/LineageWorks/plainroot-docs/blob/989cf18b0bac7b684a30b160df57f79bb572ae75/plainroot-second-design-iteration.md) governs planning, not implementation authorization. For substantial goals use separate pre-cycle, execution and post-cycle records: pinned source/installed stage, scope and exclusions, ownership, dependency inventory, acceptance and stopping conditions; then actual changes, tests, limitations, recovery and handover. Preserve independent qualification and owner release approval. Minimize task context and dependencies; justify direct, transitive, build, runtime, optional and internal dependencies against existing qualified capabilities and total maintenance/security cost. No new toolchain or infrastructure merely for convenience.
+
+Terminal target: in-house headless C/C++ Meson plainroot-vt under Plainroot API, protocol-neutral graphics and independent interoperability adapters, existing Image decoding, separate PTY/presentation. No mandatory Ghostty, Zig, Kitty or external terminal engine in the target. Preserve current backend until comparative qualification and verify clean source build after migration. This is approved design, not an installed API. Specialized VT skill follows contract inventory, not speculative interfaces.
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
