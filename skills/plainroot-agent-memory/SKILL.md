@@ -74,3 +74,7 @@ project keys, record IDs, queries, memory content, source references, prompts,
 and transcripts. Logging does not record whether the agent activated this
 skill or applied retrieved context. Keep the opt-in local to the diagnostic
 command and review the local logs before sharing them.
+
+## Chapter 08 continuity and authority
+
+Follow the [approved roadmap](https://github.com/LineageWorks/plainroot-docs/blob/989cf18b0bac7b684a30b160df57f79bb572ae75/plainroot-second-design-iteration.md). Assemble bounded task context from current authorization, pinned source, applicable decisions/amendments, skills and scoped evidence. Distinguish proposals, approvals, implemented contracts, historical results and current execution authority. Record useful failed research with provenance when authorized; supersede rather than silently overwrite approved directions. Handoffs identify starting/result revisions, scope, dependency changes, executed/failed/blocked tests, evidence, recovery and recommended next action. Preserve project restrictions and existing explicit memory-write approval rules. No new mandatory memory service or consumer dependency.
