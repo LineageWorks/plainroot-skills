@@ -32,3 +32,7 @@ See [Chapter 07](https://github.com/LineageWorks/plainroot-docs/blob/94072267128
 - Combined keyboard/pointer mappings are a next-cycle requirement, not an available API claim. Scope resolution uses actual focus/context, platform reservations and modal constraints. Accepted interactions retain origin despite modifier changes; supported behavioral modifiers may vary without ownership transfer.
 - Directional focus and controller semantic actions should not require keyboard emulation. Preserve independent focus/selection/activation, accessible alternatives, platform sticky modifiers, secure text entry and scoped diagnostics (no keylogging).
 - Qualification: inventory installed bindings and active host reservations; test native delivery, repeat, alias conflicts, invalid reload, device/focus loss, accessibility and all five locales. Distinguish documented historical evidence from new tests.
+
+## Native Terminal migration boundary
+
+[Chapter 08 amendments](https://github.com/LineageWorks/plainroot-docs/blob/989cf18b0bac7b684a30b160df57f79bb572ae75/plainroot-second-design-iteration.md) approve a future in-house plainroot-vt backend, not a shipped API. Keep application shortcuts separate from terminal input encoding and PTY foreground behavior; preserve existing clipboard, IME, focus and accessibility semantics during comparative migration. Do not introduce Ghostty, Zig or Kitty dependencies into the replacement. Protocol interoperability does not require the originating implementation.
