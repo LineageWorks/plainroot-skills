@@ -1,6 +1,6 @@
 ---
 name: plainroot-consumer-localization
-description: Localize user-facing PlainrootDE consumer applications with the required English, German, Russian, Arabic, and Hebrew language coverage.
+description: Localize user-facing PlainrootDE consumer applications with the required English, German, Italian, Russian, Arabic, and Hebrew language coverage.
 ---
 
 # PlainrootDE Consumer Localization
@@ -16,8 +16,8 @@ for runtime and packaging decisions.
   English source strings are the English UI and the gettext fallback; add an
   `en.po` only if the application uses another source language or its packaging
   explicitly requires a separate English catalog.
-- Ship complete translations for German (`de`, Deutsch), Russian (`ru`),
-  Arabic (`ar`), and Hebrew (`he`) with the application.
+- Ship complete translations for German (`de`, Deutsch), Italian (`it`, Italiano),
+  Russian (`ru`), Arabic (`ar`), and Hebrew (`he`) with the application.
 - Include every user-visible string: window titles, controls, menus, dialogs,
   validation and error messages, status text, accessibility names and
   descriptions, and command-line help when the application has a CLI.
@@ -61,10 +61,10 @@ for runtime and packaging decisions.
 - Review all translated strings for completeness, natural phrasing, correct
   plural forms, and preserved placeholders. Keep approved PlainrootDE terminology
   consistent across catalogs.
-- Check that all five languages are represented by the English source and the
-  four required catalogs, with no unfinished visible messages.
+- Check that all six languages are represented by the English source and the
+  five required catalogs, with no unfinished visible messages.
 - Validate catalog syntax and format placeholders with the available gettext
   tools, then build and exercise the consumer in the workspace's staged
-  environment for English, German, Russian, Arabic, and Hebrew.
+  environment for English, German, Italian, Russian, Arabic, and Hebrew.
 - Ensure runs resolve PlainrootDE libraries and catalogs from the workspace build
   or staged prefix rather than unrelated host installations.
