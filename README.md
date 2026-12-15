@@ -16,6 +16,7 @@ projects.
 | [Plainroot Keybindings](skills/plainroot-keybindings/SKILL.md) | Design, implement and verify configurable keyboard shortcuts, logical modifiers, command routing and focus navigation for Plainroot applications. |
 | [Plainroot Pointer Interaction](skills/plainroot-pointer-interaction/SKILL.md) | Design, implement and verify mouse clicks, pointer movement, hover, selection, drag and contextual actions in Plainroot applications. |
 | [Plainroot Freedesktop](skills/plainroot-freedesktop/SKILL.md) | Implement and verify Freedesktop interoperability, XDG directories, desktop registration, MIME, icons, portals and services. |
+| [Source discovery and dependency admission](skills/source-code-lookup/SKILL.md) | Find local source and installed libraries before proposing dependencies; document tradeoffs and obtain owner approval before adoption. |
 
 ## Use from a development workspace
 
