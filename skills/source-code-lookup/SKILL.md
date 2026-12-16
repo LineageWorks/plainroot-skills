@@ -40,6 +40,8 @@ Use the discovery tools permitted by the machine profile and distinguish these f
 
 Where available, query `pkg-config` with `--exists`, `--modversion`, `--cflags`, and `--libs`, and inspect the selected `.pc` file. Check include paths, static and shared libraries, relevant environment overrides, and runtime resolution with suitable tools such as `readelf` or the profile’s linker-cache query. Package-manager metadata, a `.pc` file, a library filename, or a source checkout alone does not prove that the required API links and runs. If compatibility remains uncertain, use a small compile/link probe in a fresh temporary directory against the discovered installation; do not install anything to make the probe pass.
 
+For staged SDKs, verify that the selected metadata, resolved headers and linked libraries stay inside the intended stage or its documented host dependencies. Record the metadata file and any prefix rewriting or sysroot.
+
 Do not silently choose among multiple versions or prefixes. Record which one the project build and runtime actually select, plus any ABI or loader-path conflict.
 
 ## Compare existing solutions before proposing an addition
@@ -55,6 +57,8 @@ Check whether the exact required behavior is already covered by a Plainroot API,
 - whether a small adapter, optional integration, or internal implementation is sufficient.
 
 Do not recommend a library solely because it is installed, appears in a package search, or is already used for an unrelated feature. Do not claim that an implementation is unusable because one search root was empty; state the exact search scope and remaining uncertainty.
+
+Keep a verified, currently retained dependency available as a control for any proposed replacement. Compare the candidate against the same expected behavior and supported environments before proposing removal.
 
 ## Owner approval before admission
 
@@ -73,6 +77,8 @@ The request should identify:
 Approval must name the dependency/toolchain and its intended scope. Approval for one machine, project, version, or qualification experiment does not authorize broader adoption. Presence on a machine, success of a local experiment, mention in a roadmap, or approval of a different dependency is not approval. Preserve existing dependencies during the investigation; removal or replacement requires separate authorization. If approval is absent, record the candidate as proposed or blocked and continue independent work.
 
 After approval, follow the owning machine’s build and installation conventions. Use a fresh build directory and isolated prefix when the profile supports them, record exact source revisions and dependency versions, and keep qualification results separate from adoption approval.
+
+When moving reviewed guidance into a shared workspace, confirm that each alias resolves to the reviewed skill at the approved revision. Keep existing alias targets and permissions in the comparison. If rollback is needed, restore the prior alias and revision through the owning workspace workflow.
 
 ## Report the evidence
 
